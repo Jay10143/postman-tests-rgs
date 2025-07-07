@@ -1,0 +1,8 @@
+{
+  "devDependencies": {
+    "newman-reporter-allure": "^3.3.0"
+  },
+  "dependencies": {
+    "allure": "^3.0.0-beta.15"
+  }
+}
