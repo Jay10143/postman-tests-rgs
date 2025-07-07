@@ -1,0 +1,16 @@
+{
+	"id": "db746dbb-96e7-4ad2-8909-b69bca476479",
+	"values": [
+				{
+			"key": "url",
+			"value": "http://ktj-gwpc-dev-app.rgs.ru:8080",
+			"type": "default",
+			"enabled": true
+		}
+		
+	],
+	"name": "Globals",
+	"_postman_variable_scope": "globals",
+	"_postman_exported_at": "2025-07-07T12:31:48.701Z",
+	"_postman_exported_using": "Postman/11.50.0"
+}
